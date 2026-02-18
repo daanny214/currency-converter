@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💱 XChange - Currency & Crypto Converter
 
-## Getting Started
+A modern, real-time currency and cryptocurrency converter built with Next.js, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## ✨ Features
+
+### Currency Converter
+
+- 💵 Convert between 160+ world currencies
+- 🔍 Searchable currency dropdown with flags
+- 🌟 Popular currency shortcuts (USD, EUR, GBP, NGN, etc.)
+- 🔄 One-click currency swap
+- 📊 Live exchange rates updated hourly
+- ⏰ Real-time rate timestamps
+
+### Crypto Converter
+
+- ₿ Convert 50+ cryptocurrencies to fiat
+- 💰 Live prices from CoinGecko API
+- 🚀 Popular crypto shortcuts (BTC, ETH, BNB, etc.)
+- 🔍 Searchable crypto dropdown
+- 💱 Support for 7 major fiat currencies
+
+### UI/UX
+
+- 📱 Fully responsive design
+- 🎨 Beautiful gradient UI
+- 🔀 Tab switcher between currency/crypto modes
+- ⚡ Real-time conversion as you type
+- 🎯 Clean, minimal interface
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+
+### Installation
 
 ```bash
+# Clone the repo
+git clone https://github.com/daanny214/currency-converter.git
+cd currency-converter
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Built With
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js 15** - React framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **Lucide React** - Icons
+- **ExchangeRate-API** - Currency rates
+- **CoinGecko API** - Crypto prices
 
-## Learn More
+### Crypto Rates
 
-To learn more about Next.js, take a look at the following resources:
+- Provider: CoinGecko
+- Free tier: 50 calls/minute
+- Updates: Real-time
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+MIT License
 
-## Deploy on Vercel
+## 👤 Developer
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Built by **Daniel Isiyemi** - [GitHub](https://github.com/daanny214)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+⭐ If you like this project, give it a star!
